@@ -136,7 +136,7 @@ export const BoardPopupData = [
     title: "resume",
     content:
       "I’m an engineering student and a 3D full-stack developer, currently working as a frontend intern at Code Nimbus Solutions, a product-based company that helps businesses build and scale their digital presence. As an intern, I build wedding templates. I’m always open to collaborating on interesting projects, and I’d love to explore new ideas and build meaningful connections along the way.",
-    link: "https://drive.google.com/file/d/1wyel5YMMUk9YlNOpfzuJHQ3f7UAjRWoY/view?usp=sharing",
+    link: "https://akashdpcali-cloud.github.io/resume/resume.pdf",
   },
   {
     board: "conor_board",
